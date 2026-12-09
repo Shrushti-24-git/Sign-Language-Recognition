@@ -4,9 +4,16 @@ __pycache__/
 venv/
 .env
 
+.DS_Store
+
+# Dataset videos and extracted landmarks
+dataset/raw/
 dataset/processed/
 
-*.h5
-*.keras
+# Trained model files and evaluation outputs
+models/
 
-.DS_Store
+# Local editor settings
+.claude/
+.jolli/
+.vscode/
